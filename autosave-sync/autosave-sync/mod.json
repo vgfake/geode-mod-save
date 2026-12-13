@@ -1,0 +1,14 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "ios": "2.2091", "mac": "2.2091" },
+    "version": "v0.1.0",
+    "id": "player.autosave-sync",
+    "name": "Autosave Sync",
+    "developer": "Player",
+    "description": "Loads and saves your GD account automatically, with local backups.",
+    "settings": {
+        "auto-sync": { "name": "Auto sync", "description": "Load and save your account automatically.", "type": "bool", "default": true },
+        "interval": { "name": "Check every (minutes)", "description": "How often to check the account while in menus.", "type": "int", "default": 5, "min": 2, "max": 60 },
+        "backups": { "name": "Backups to keep", "description": "Older backups are deleted. Set to 0 to turn backups off.", "type": "int", "default": 3, "min": 0, "max": 20 }
+    }
+}
