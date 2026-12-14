@@ -23,8 +23,8 @@ static void backupLocal() {
     LocalLevelManager::get()->save(false);
 
     std::error_code ec;
-    fs::path root = Mod::get()->getSaveDir() / "backups";
-    fs::path game = dirs::getSaveDir();
+\    fs::path root = fs::path(Mod::get()->getSaveDir().native()) / "backups";
+    fs::path game = fs::path(dirs::getSaveDir().native());
 
     for (int64_t i = 20; i >= keep; i--) fs::remove_all(root / std::to_string(i), ec);
     for (int64_t i = keep - 1; i >= 1; i--) {
